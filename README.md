@@ -27,7 +27,6 @@ Networking student building toward a network engineering career. I'm pursuing a 
 |----------|----------------------|
 | Routing & Switching | Cisco IOS, static/default/floating static routes, IPv4 & IPv6 addressing, subnetting & VLSM |
 | Network Tools | Packet Tracer, Wireshark, tcpdump, OSI/TCP-IP troubleshooting |
-| Systems | Windows Server, Active Directory, Hyper-V, Linux CLI, BIOS/UEFI |
 | Systems & Virtualization | Windows Server, Active Directory, WDS (PXE deployment), Proxmox VE, Hyper-V, Linux CLI, BIOS/UEFI |
 | Security | SIEM (Splunk, Chronicle), IDS/IPS, NIST CSF, Incident Response |
 | Scripting | Python, Bash, PowerShell, SQL, Windows CMD |
