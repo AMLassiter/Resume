@@ -16,11 +16,11 @@ Networking student building toward a network engineering career. I'm pursuing a 
 
 ## Experience Highlights
 - **IT Open Lab Assistant, FSCJ** (Sept 2026–present): Support students with Cisco networking, hardware, and software labs
-- **Server Lab Internship, FSCJ**: Building a bare-metal server lab, including troubleshooting PXE boot and restoring a Linux server
+- **Server Lab Internship, FSCJ**: Building a bare-metal server lab with Proxmox VE and Windows Server, deploying OS images over the network with WDS and PXE, troubleshooting PXE boot failures, and restoring a Linux server
 
 ## Home Lab
 - **Physical Cisco lab:** Catalyst 3850, 2960, and 2960-X switches; ISR 4331 and ISR 2911 routers
-- **Virtual lab (MEGATRON):** Hyper-V environment with domain controllers, member servers, and a Windows 11 client
+- **Virtualization:** Proxmox VE and Hyper-V hosting Windows Server, including domain controllers, member servers, and a Windows 11 client
 
 ## Technical Skills
 | Category | Tools & Technologies |
@@ -28,6 +28,7 @@ Networking student building toward a network engineering career. I'm pursuing a 
 | Routing & Switching | Cisco IOS, static/default/floating static routes, IPv4 & IPv6 addressing, subnetting & VLSM |
 | Network Tools | Packet Tracer, Wireshark, tcpdump, OSI/TCP-IP troubleshooting |
 | Systems | Windows Server, Active Directory, Hyper-V, Linux CLI, BIOS/UEFI |
+| Systems & Virtualization | Windows Server, Active Directory, WDS (PXE deployment), Proxmox VE, Hyper-V, Linux CLI, BIOS/UEFI |
 | Security | SIEM (Splunk, Chronicle), IDS/IPS, NIST CSF, Incident Response |
 | Scripting | Python, Bash, PowerShell, SQL, Windows CMD |
 | Support | Help desk, technical writing, troubleshooting methodology |
@@ -48,10 +49,9 @@ Networking student building toward a network engineering career. I'm pursuing a 
 ## Career Overview
 Transitioning from 14 years in STEM education to cybersecurity, bringing
 deep experience in analytical thinking, technical troubleshooting, and
-communicating complex concepts to diverse audiences. Currently completing
+communicating complex concepts to diverse audiences. Currently completed
 A+ certification coursework, Cisco CCNA networking, and server
-configuration while actively pursuing cybersecurity analyst positions
-in the Chicago, IL and Detroit/Dearborn, MI areas.
+configuration.
 
 ## Professional Affiliations
 - Women in Cybersecurity (WiCys) - Mentorship Program
