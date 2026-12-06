@@ -1,26 +1,36 @@
-# Resume
-Cybersecurity Analyst | CompTIA Security+ | Networking, Systems Admin &amp; Incident Response | Open to opportunities in Chicago,IL or Detroit/Dearborn, MI
-# Hi, I'm A.M. Lassiter 👋
-Cybersecurity Professional | Network Support Technician | IT Support Specialist | Former STEM Educator (Science, Technology. & Math)
+# Andie (Andrine) Lassiter
+**Network Engineer | CompTIA Security+ | CCNA in Progress | Routing, Switching & Infrastructure**
+
+📄 [View my resume](Andrine_Lassiter_Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/andrine-lassiter-17a60464)
 
 ## About Me
-Cybersecurity professional with CompTIA Security+ and Google Cybersecurity Professional Certificate. Completing CompTIA A+ coursework, Cisco CCNA networking, and server configuration at FLorida State College at Jacksonville. 14 years of analytical thinking, communication, and problem-solving expertise from STEM education.
+Networking student building toward a network engineering career. I'm pursuing a BAS in Computer Systems Networking at Florida State College at Jacksonville (expected August 2027) and have completed FSCJ's Network Support Technician Technical Certificate. I work hands-on every day: as an IT Open Lab Assistant supporting students on Cisco, hardware, and software labs, in an internship building a bare-metal server lab, and in my own physical Cisco home lab. Security+ certified, with 11 years of STEM teaching behind me. That background makes me strong at troubleshooting, documentation, and explaining technical topics clearly.
 
 ## Certifications
 - CompTIA Security+ (SY0-701)
+- Network Support Technician Technical Certificate (FSCJ)
 - Google Cybersecurity Professional Certificate
-- Google IT Support Professional Certificate (In-Progress)
+- Cisco CCNA (in progress)
 - UNF AI for Work and Life Certification
-- Florida Professional Teaching Certificate (Grades 5-9, Math & Science)
+- Florida Professional Teaching Certificate (Grades 5–9, Math & Science)
+
+## Experience Highlights
+- **IT Open Lab Assistant, FSCJ** (Sept 2026–present): Support students with Cisco networking, hardware, and software labs
+- **Server Lab Internship, FSCJ**: Building a bare-metal server lab, including troubleshooting PXE boot and restoring a Linux server
+
+## Home Lab
+- **Physical Cisco lab:** Catalyst 3850, 2960, and 2960-X switches; ISR 4331 and ISR 2911 routers
+- **Virtual lab (MEGATRON):** Hyper-V environment with domain controllers, member servers, and a Windows 11 client
 
 ## Technical Skills
 | Category | Tools & Technologies |
 |----------|----------------------|
-| Security | SIEM (Splunk, Chronicle). IDS/IPS, NIST CSF, Incident Response |
-| Network  | Wireshark, tcpdump, Cisco IOS, Packet Tracer, OSI/TCP-IP, VLSM |
-| Systems  | Windows Server, Active Directory, BIOS/UEFI, Linux CLI         |
-|Scripting | Python, SQL, Bash, Powershell, Windows CMD                     |
-| Support  | Help Desk, Technical Writing, Troubleshooting Methodology      |
+| Routing & Switching | Cisco IOS, static/default/floating static routes, IPv4 & IPv6 addressing, subnetting & VLSM |
+| Network Tools | Packet Tracer, Wireshark, tcpdump, OSI/TCP-IP troubleshooting |
+| Systems | Windows Server, Active Directory, Hyper-V, Linux CLI, BIOS/UEFI |
+| Security | SIEM (Splunk, Chronicle), IDS/IPS, NIST CSF, Incident Response |
+| Scripting | Python, Bash, PowerShell, SQL, Windows CMD |
+| Support | Help desk, technical writing, troubleshooting methodology |
 
 ## Featured Projects
 - [Resume](https://github.com/AMLassiter/Resume-CTS1154C-Classwork-/blob/e067aed8ecf53fc6b23e861b082e18b0d5c6f0ca/Andrine_Lassiter_Resume.pdf) - Professional resume
@@ -43,12 +53,6 @@ A+ certification coursework, Cisco CCNA networking, and server
 configuration while actively pursuing cybersecurity analyst positions
 in the Chicago, IL and Detroit/Dearborn, MI areas.
 
-## Currently Learning
-- CompTIA A+ Core 1 & Core 2 preparation
-- Cisco CCNA Introduction to Networks
-- Windows Server administration and configuration
-- IPv4/IPv6 subnetting and VLSM addressing
-
 ## Professional Affiliations
 - Women in Cybersecurity (WiCys) - Mentorship Program
 - Black Girls Hack (BGH)
@@ -56,4 +60,4 @@ in the Chicago, IL and Detroit/Dearborn, MI areas.
 ##Connect With Me
 - LinkedIn: [www.linkedin.com/in/andrine-lassiter-17a60464]
 - Email: [melvinalassiter@outlook.com]
-- Location: Available to relocate (August 2026)
+- Location: Available to relocate (August 2027)
